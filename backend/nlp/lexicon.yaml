@@ -1,0 +1,207 @@
+# Concept IDs are shared across script, language and register. Phonetic groups below
+# limit themselves to equivalent spellings, independently of semantic synonyms.
+concepts:
+  handpump: [handpump, hand pump, hp, हैंडपंप, हैंड पंप, हैण्डपम्प, हैंड पम्प, नल, nal, chapakal, चापाकल]
+  pipeline: [pipeline, pipe line, supply pipe, main line, पानी की पाइप, पाइपलाइन, पाइप लाइन, पाईप लाइन, paani ki line, paani ka pipe, pipe]
+  leak: [leak, leaking, leakage, seepage, रिसाव, लीकेज, लीक, टपकना, tapak, tapak raha, paani ris raha]
+  burst_pipe: [burst pipe, pipe burst, pipe split, फटी पाइप, पाइप फट गई, पाइप फट गया, pipe phat, pipe fat, line phat]
+  motor: [motor, pump motor, water motor, मोटर, मोटर पंप, मोटर जल गई, motor jal, motor kharab]
+  tanker: [tanker, water tanker, tanker truck, tankr, tankar, टैंकर, टेंकर, पानी की गाड़ी, tanker gadi, tanker gaadi]
+  supply_timing: [supply timing, water timing, water schedule, supply schedule, supply hours, irregular hours, पानी का समय, जल आपूर्ति का समय, पानी की बारी, सप्लाई टाइम, paani ka time, pani ka samay, jalapurti samay, supply ka time]
+  interruption: [no water, water cut, supply cut, interrupted supply, पानी बंद, पानी नहीं आता, जलापूर्ति बंद, paani band, pani band, pani nahi, nal band, paani nahi aa raha]
+  low_pressure: [low pressure, low water pressure, weak flow, कम दबाव, पानी की धार कम, दबाव कम, pressure kam, kam pressure, halki dhaar]
+  dirty_water: [dirty water, contaminated water, murky water, cloudy water, muddy water, discoloured water, discolored water, गंदा पानी, गन्दा पानी, मटमैला पानी, दूषित पानी, मैला पानी, ganda paani, ganda pani, maila pani, matmaila pani]
+  smelly_water: [smelly water, foul water, foul smell, bad smell, sewage smell, बदबूदार पानी, पानी में बदबू, सड़ी गंध, दुर्गंध, badbudar pani, badbu wala paani, paani me badbu, gandi smell]
+  sediment: [sediment, grit, sand in water, silt, मिट्टी वाला पानी, पानी में रेत, तलछट, पानी में मिट्टी, pani mein ret, mitti wala pani]
+  borewell: [bore, borewell, bore well, boring, बोर, बोरवेल, बोरवैल, बोरिंग, borwell]
+  tubewell: [tubewell, tube well, नलकूप, ट्यूबवेल, ट्यूब वेल, nalkup, nalkoop, tubewel]
+  meter: [meter, water meter, metre, मीटर, जल मीटर, पानी का मीटर, paani ka meter, meter reading, मीटर रीडिंग]
+  bill: [bill, bills, billing, water bill, tariff, बिल, पानी का बिल, जल कर, जलकर, paani ka bill, paani ka bil, bill galat]
+  connection: [connection, water connection, new connection, conection, कनेक्शन, कनेकसन, जल कनेक्शन, नल कनेक्शन, nal connection, pani connection, connection pending]
+  shutoff_valve: [valve, shutoff valve, gate valve, वाल्व, वॉल्व, नल की चाबी, valv, valve ki chabi]
+  water_tank: [tank, water tank, overhead tank, reservoir, टंकी, पानी की टंकी, जलाशय, tanki, paani ki tanki, jalashay]
+  treatment: [filtration, water filter, chlorination, chlorine, जल शोधन, फ़िल्टर, फिल्टर, क्लोरीन, filter karao, chlorine dalo]
+  street_lighting: [street light, street lights, street lighting, streetlight, street lite, स्ट्रीट लाइट, स्ट्रीटलाइट, सड़क की बत्ती, गली की बत्ती, sadak ki batti, gali ki light, gali ki batti]
+  lamp: [bulb, lamp, led bulb, बल्ब, बत्ती, लैंप, लाइट का बल्ब, batti, bulb band]
+  flicker: [flicker, flickering, blinking, blink, झिलमिल, टिमटिमाना, टिमटिमा रही, timtima, blink kar, light blink]
+  outage: [outage, power cut, electricity cut, light outage, बिजली गुल, बिजली बंद, बत्ती गुल, bijli gayi, bijli gul, light nahi, light band]
+  repair: [repair, repairs, fix, maintenance, मरम्मत, सुधार, दुरुस्ती, ठीक करना, marammat, theek kar, thik karo]
+  technician: [mechanic, technician, plumber, fitter, मिस्त्री, तकनीशियन, प्लंबर, कर्मी, mistri, mistrii, karigar]
+  faulty: [faulty, defective, broken, out of order, खराब, खराबी, खाराब, kharab, kharaab, kharap, bigad, बिगड़ा]
+
+phonetic_equivalences:
+  kharab: [kharab, kharaab, kharap, खराब, ख़राब, खाराब, खराबी, kharabi]
+  paani: [paani, pani, panee, पानी, पानि, पाणी]
+  nahi: [nahi, nahin, nhi, nai, नहीं, नहि]
+  handpump: [handpump, hand pump, हैंडपंप, हैण्डपम्प, हैंड पंप, हैंड पम्प, हेण्डपंप]
+  pipeline: [pipeline, pipe line, पाइपलाइन, पाइप लाइन, पाईप लाइन, पाइपलाईन]
+  tanker: [tanker, tankr, tankar, tenkar, टैंकर, टेंकर, टेन्कर]
+  connection: [connection, conection, connexion, कनेक्शन, कनेकसन, कनैक्शन]
+  bijli: [bijli, bijlee, बिजली, बिज्ली]
+  theek: [theek, thik, thiik, ठीक]
+
+romanized_markers:
+  aaj: 1.5
+  ab: 0.7
+  abhi: 1.5
+  aa: 0.35
+  aata: 1.75
+  aati: 1.75
+  ada: 0.5
+  acha: 1.1
+  accha: 1.1
+  andar: 1.4
+  apna: 1.3
+  apni: 1.3
+  aur: 1.2
+  bahar: 1.4
+  bahut: 1.7
+  band: 0.45
+  bandh: 1.5
+  bata: 1.5
+  batao: 1.6
+  batti: 1.9
+  behtar: 1.4
+  bhej: 1.8
+  bhai: 1.8
+  bhar: 1.3
+  bhara: 1.5
+  bharna: 1.5
+  bijli: 1.9
+  bigad: 2.0
+  boond: 1.85
+  bohot: 1.8
+  bura: 1.5
+  chahiye: 1.8
+  chal: 1.3
+  chala: 1.4
+  chalu: 1.8
+  chakkar: 1.8
+  dena: 1.35
+  dekho: 1.7
+  dekha: 1.6
+  diya: 1.6
+  dikkat: 1.9
+  din: 1.15
+  do: 0.1
+  dubara: 1.75
+  ek: 0.7
+  fir: 1.45
+  gaadi: 1.85
+  gaya: 1.4
+  gayi: 1.5
+  gali: 1.7
+  ganda: 1.7
+  ghar: 1.9
+  hua: 1.3
+  hui: 1.3
+  hum: 0.85
+  hun: 1.3
+  hu: 0.85
+  hai: 1.9
+  hain: 1.85
+  ho: 0.4
+  idhar: 1.6
+  isko: 1.6
+  jal: 1.4
+  jao: 1.3
+  jata: 1.3
+  jati: 1.3
+  jaye: 1.4
+  jaldi: 1.75
+  ji: 0.7
+  kab: 1.7
+  ka: 0.4
+  kai: 0.45
+  kal: 1.3
+  kam: 1.15
+  kaam: 1.65
+  kar: 1.1
+  kare: 1.1
+  karo: 1.7
+  karna: 1.7
+  karke: 1.75
+  ke: 0.35
+  ki: 0.4
+  kiya: 1.65
+  kidhar: 1.6
+  kisko: 1.65
+  ko: 0.45
+  kripya: 1.85
+  kyun: 1.65
+  kya: 1.7
+  kharaab: 2.0
+  kharab: 2.0
+  kharap: 2.0
+  khol: 1.4
+  laga: 1.35
+  lag: 1.1
+  lekin: 1.75
+  liya: 1.5
+  logon: 1.7
+  main: 0.15
+  makaan: 1.8
+  mat: 0.15
+  me: 0.15
+  mein: 1.4
+  mera: 1.75
+  meri: 1.75
+  mere: 1.3
+  mila: 1.5
+  milta: 1.65
+  milti: 1.7
+  mitti: 1.8
+  mistri: 1.85
+  mohalla: 1.85
+  mujhe: 1.85
+  naam: 1.45
+  nahin: 1.9
+  nahi: 1.85
+  nai: 1.25
+  nal: 1.9
+  nalkup: 2.0
+  nhi: 1.75
+  nikal: 1.65
+  paani: 2.0
+  pani: 1.95
+  pni: 1.5
+  par: 0.45
+  parso: 1.75
+  pe: 0.5
+  pehle: 1.65
+  phat: 1.55
+  phir: 1.7
+  poora: 1.7
+  purana: 1.65
+  raat: 1.6
+  raha: 1.55
+  rahi: 1.55
+  rahe: 1.5
+  roj: 1.6
+  roz: 1.6
+  rupe: 1.65
+  sahi: 1.35
+  samay: 1.7
+  se: 0.4
+  shaam: 1.75
+  shikayat: 2.0
+  subah: 1.75
+  sukha: 1.6
+  tapak: 1.85
+  tha: 0.95
+  thi: 0.95
+  theek: 1.8
+  thik: 1.7
+  thoda: 1.75
+  toh: 1.0
+  udhar: 1.65
+  uska: 1.45
+  uth: 1.25
+  wala: 1.45
+  wale: 1.45
+  wali: 1.45
+  wapas: 1.65
+  yaha: 1.55
+  yahan: 1.65
+  yeh: 1.35
+  zyada: 1.8

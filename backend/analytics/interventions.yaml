@@ -1,0 +1,200 @@
+- code: PARTS_COUNT
+  title: Reconcile repair stock at the depot
+  cause_codes: [PARTS_MATERIAL_SHORTAGE]
+  steps:
+    - Count usable rods, seals and other parts named in recent work orders.
+    - Record stockouts and assign a date and owner for replenishment.
+  owner_role: Block stores officer
+  effort: low
+  success_indicator: Weekly stockout days for the required parts
+  standard_ref_note: verify against department service standards
+- code: PARTS_KIT
+  title: Stock a field repair kit
+  cause_codes: [PARTS_MATERIAL_SHORTAGE, TEMPORARY_FIX_NOT_PERMANENT]
+  steps:
+    - Assemble compatible parts for the most frequent local faults.
+    - Log what each crew uses and replenish against the log.
+  owner_role: Field maintenance supervisor
+  effort: medium
+  success_indicator: Share of local repairs completed without a second parts trip
+  standard_ref_note: verify against department service standards
+- code: PARTS_REPLENISH
+  title: Trial a minimum-stock replenishment rule
+  cause_codes: [PARTS_MATERIAL_SHORTAGE]
+  steps:
+    - Set reorder points from recent observed usage and delivery lead times.
+    - Review weekly and reconcile deliveries against the stock register.
+  owner_role: District procurement officer
+  effort: medium
+  success_indicator: Stockout frequency for priority parts
+  standard_ref_note: verify against department service standards
+- code: VISIT_COVER
+  title: Assign temporary field-visit coverage
+  cause_codes: [STAFF_VACANCY_NO_VISIT]
+  steps:
+    - Confirm the uncovered rounds and assign an available technician.
+    - Share the visit list, due dates and contact details with dispatch.
+  owner_role: Block maintenance supervisor
+  effort: low
+  success_indicator: Share of scheduled site visits completed
+  standard_ref_note: verify against department service standards
+- code: VISIT_BACKLOG
+  title: Review the site-visit backlog each morning
+  cause_codes: [STAFF_VACANCY_NO_VISIT, ROUTING_JURISDICTION_PINGPONG]
+  steps:
+    - List open complaints without a recorded visit.
+    - Assign an owner and visit date and follow up on overdue assignments.
+  owner_role: District operations officer
+  effort: low
+  success_indicator: Median time to a recorded first site visit
+  standard_ref_note: verify against department service standards
+- code: VISIT_STAFFING
+  title: Review staffing for the affected service area
+  cause_codes: [STAFF_VACANCY_NO_VISIT]
+  steps:
+    - Check vacancies, actual field coverage and case volume.
+    - Agree a staffing or coverage plan and confirm the next roster review.
+  owner_role: District engineering lead
+  effort: high
+  success_indicator: Share of rostered rounds with confirmed coverage
+  standard_ref_note: verify against department service standards
+- code: PATCH_INSPECT
+  title: Inspect the recurring repair location
+  cause_codes: [TEMPORARY_FIX_NOT_PERMANENT, INFRA_AGEING_CAPACITY]
+  steps:
+    - Confirm the physical location and inspect the previous repair.
+    - Record the fault mechanism, service test and permanent repair options.
+  owner_role: Field engineering supervisor
+  effort: medium
+  success_indicator: Share of sampled recurring faults with an inspected repair plan
+  standard_ref_note: verify against department service standards
+- code: PATCH_REPLACE
+  title: Plan permanent replacement of the failed section
+  cause_codes: [TEMPORARY_FIX_NOT_PERMANENT, INFRA_AGEING_CAPACITY]
+  steps:
+    - Check condition, materials and the outage plan for the affected section.
+    - Schedule replacement and verify service after commissioning.
+  owner_role: District engineering lead
+  effort: high
+  success_indicator: Repeat complaints after the replacement and service check
+  standard_ref_note: verify against department service standards
+- code: PATCH_RECHECK
+  title: Recheck temporary repairs in the field
+  cause_codes: [TEMPORARY_FIX_NOT_PERMANENT, CLOSURE_WITHOUT_VERIFICATION]
+  steps:
+    - Record the temporary measure and schedule a dated return visit.
+    - Test the repair during use and escalate any recurring failure.
+  owner_role: Block maintenance supervisor
+  effort: low
+  success_indicator: Share of temporary repairs with a recorded follow-up test
+  standard_ref_note: verify against department service standards
+- code: CONTRACT_STATUS
+  title: Reconcile work progress and payment records
+  cause_codes: [CONTRACTOR_PAYMENT_DELAY]
+  steps:
+    - Compare site progress with accepted milestones and invoice status.
+    - Record the outstanding approval or work item and assign a contact for follow-up.
+  owner_role: District contracts officer
+  effort: low
+  success_indicator: Share of affected milestones with a confirmed blocker and owner
+  standard_ref_note: verify against department service standards
+- code: CONTRACT_RECOVERY
+  title: Agree a dated completion plan with the contractor
+  cause_codes: [CONTRACTOR_PAYMENT_DELAY]
+  steps:
+    - Inspect unfinished work and confirm the resources needed to resume it.
+    - Agree dated milestones and verify each at the site.
+  owner_role: District engineering lead
+  effort: medium
+  success_indicator: Share of agreed completion milestones verified by the target date
+  standard_ref_note: verify against department service standards
+- code: ROUTING_OWNER
+  title: Assign one accountable receiving unit
+  cause_codes: [ROUTING_JURISDICTION_PINGPONG]
+  steps:
+    - Resolve the disputed jurisdiction using the service and location.
+    - Record the accepting unit and an escalation contact before reassignment.
+  owner_role: District grievance coordinator
+  effort: low
+  success_indicator: Reassignments per affected complaint
+  standard_ref_note: verify against department service standards
+- code: ROUTING_MAP
+  title: Review service responsibility boundaries with intake
+  cause_codes: [ROUTING_JURISDICTION_PINGPONG]
+  steps:
+    - Compare recent transfer paths with the current responsibility directory.
+    - Document exceptions and brief dispatch on the updated routing choices.
+  owner_role: District grievance coordinator
+  effort: medium
+  success_indicator: Share of affected cases accepted on the first routing decision
+  standard_ref_note: verify against department service standards
+- code: CAPACITY_MEASURE
+  title: Measure service during the reported peak period
+  cause_codes: [INFRA_AGEING_CAPACITY]
+  steps:
+    - Take basic flow or pressure readings at representative affected points.
+    - Repeat during off-peak hours and record the time and equipment used.
+  owner_role: Field engineering supervisor
+  effort: low
+  success_indicator: Share of planned peak and off-peak measurement pairs recorded
+  standard_ref_note: verify against department service standards
+- code: CAPACITY_PLAN
+  title: Assess the constrained service segment
+  cause_codes: [INFRA_AGEING_CAPACITY]
+  steps:
+    - Review service measurements, demand timing and asset condition.
+    - Compare operating adjustments and rehabilitation options and record an owner.
+  owner_role: District engineering lead
+  effort: high
+  success_indicator: Change in measured service at affected peak periods
+  standard_ref_note: verify against department service standards
+- code: CLOSURE_SAMPLE
+  title: Independently verify a sample of flagged closures
+  cause_codes: [CLOSURE_WITHOUT_VERIFICATION]
+  steps:
+    - Select flagged cases across the affected ward and review the recorded action.
+    - Verify restoration by a site check or approved confirmation route.
+  owner_role: District quality reviewer
+  effort: low
+  success_indicator: Share of sampled closures with verified service restoration
+  standard_ref_note: verify against department service standards
+- code: CLOSURE_FIELDS
+  title: Add a closure verification checklist for the crew
+  cause_codes: [CLOSURE_WITHOUT_VERIFICATION, STAFF_VACANCY_NO_VISIT]
+  steps:
+    - Record the action, location, date and test result for each relevant closure.
+    - Review a sample of completed checklists and coach on recurring omissions.
+  owner_role: Block maintenance supervisor
+  effort: medium
+  success_indicator: Share of audited closures with a concrete action and verification record
+  standard_ref_note: verify against department service standards
+- code: COMM_NOTICE
+  title: Publish and update the ward service schedule
+  cause_codes: [CITIZEN_COMMUNICATION_GAP]
+  steps:
+    - Confirm the schedule with dispatch before publishing the ward notice.
+    - Update the notice through the same channels when timing or routes change.
+  owner_role: Ward service coordinator
+  effort: low
+  success_indicator: Share of schedule changes communicated before the revised service window
+  standard_ref_note: verify against department service standards
+- code: COMM_CALLBACK
+  title: Check that affected residents received the update
+  cause_codes: [CITIZEN_COMMUNICATION_GAP, CLOSURE_WITHOUT_VERIFICATION]
+  steps:
+    - Use the approved contact process to sample receipt of recent service updates.
+    - Record delivery gaps and correct the distribution process.
+  owner_role: Grievance desk supervisor
+  effort: medium
+  success_indicator: Share of sampled recipients who received the correct service update
+  standard_ref_note: verify against department service standards
+- code: COMM_DISPATCH
+  title: Record a dispatch contact for service changes
+  cause_codes: [CITIZEN_COMMUNICATION_GAP, ROUTING_JURISDICTION_PINGPONG]
+  steps:
+    - Assign a dispatch contact for schedule changes and missed service windows.
+    - Give intake the update log and agree who confirms each revised notice.
+  owner_role: Service dispatch lead
+  effort: low
+  success_indicator: Share of changes with a confirmed responsible contact and notice record
+  standard_ref_note: verify against department service standards

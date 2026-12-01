@@ -1,0 +1,21 @@
+{
+  "encoder": "multilingual E5-small",
+  "source": "Phase 3 written test set",
+  "scores": [
+    {
+      "style": "Hindi",
+      "correct": 36,
+      "total": 80
+    },
+    {
+      "style": "Hinglish",
+      "correct": 35,
+      "total": 70
+    },
+    {
+      "style": "English",
+      "correct": 24,
+      "total": 50
+    }
+  ]
+}

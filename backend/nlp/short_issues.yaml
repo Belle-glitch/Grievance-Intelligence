@@ -1,0 +1,157 @@
+# Exact phrases for the short-input Lab policy. They do not train the classifier.
+public_health_engineering/supply_timing/interruption:
+  - paani nahi
+  - pani nahi
+  - panee nahi
+  - paani nahin
+  - paani nhi
+  - पानी नहीं
+  - nal band
+  - नल बंद
+  - nal mein paani nahi
+  - nal mein pani nahi
+  - नल में पानी नहीं
+  - supply band
+  - supply band hai
+  - सप्लाई बंद
+  - जलापूर्ति बंद
+  - paani nahi aa raha
+  - pani nahi aa raha
+  - pani nhi aa rha
+  - पानी नहीं आ रहा
+  - पानी नहीं आता
+  - paani band
+  - pani band
+  - पानी बंद
+  - no water
+  - no water supply
+  - water supply cut
+
+public_health_engineering/handpump/no_water:
+  - handpump no water
+  - handpump mein paani nahi
+  - handpump se pani nahi
+  - हैंडपंप में पानी नहीं
+  - हैंडपंप से पानी नहीं
+
+public_health_engineering/handpump/low_yield:
+  - handpump se kam paani
+  - handpump gives little water
+  - हैंडपंप से कम पानी
+
+public_health_engineering/handpump/mechanical_failure:
+  - handpump lever broken
+  - handpump lever stuck
+  - handpump handle toot gaya
+  - handpump kharab
+  - हैंडपंप खराब
+  - हैंडपंप का हत्था टूटा
+
+public_health_engineering/pipeline/leak:
+  - pipe leak
+  - pipe leek
+  - paip leak
+  - pipeline leak
+  - pipe se paani leak
+  - पाइप में रिसाव
+  - पाइपलाइन में रिसाव
+
+public_health_engineering/pipeline/burst:
+  - pipe burst
+  - pipe phat gayi
+  - pipe phat gaya
+  - पाइप फट गई
+  - पाइप फट गया
+
+public_health_engineering/pipeline/low_pressure:
+  - low water pressure
+  - paani ka pressure kam
+  - nal ka pressure kam
+  - पानी का दबाव कम
+  - नल का दबाव कम
+
+public_health_engineering/tanker/missed_delivery:
+  - tanker nahi aaya
+  - tanker nahin aya
+  - टैंकर नहीं आया
+  - tanker never arrived
+
+public_health_engineering/tanker/late_delivery:
+  - tanker late
+  - tanker der se aaya
+  - टैंकर देर से आया
+
+public_health_engineering/tanker/insufficient_volume:
+  - tanker mein kam paani
+  - tanker khaali
+  - टैंकर में कम पानी
+  - टैंकर खाली
+
+public_health_engineering/water_quality/discoloration:
+  - peela paani
+  - peela pani
+  - पीला पानी
+  - मटमैला पानी
+  - paani ka rang badla
+  - पानी का रंग बदला
+  - discoloured tap water
+
+public_health_engineering/water_quality/foul_smell:
+  - badbu wala paani
+  - paani mein badbu
+  - badbudar paani
+  - पानी में बदबू
+  - बदबूदार पानी
+  - smelly tap water
+
+public_health_engineering/water_quality/sediment:
+  - paani mein ret
+  - पानी में रेत
+  - पानी में मिट्टी
+  - sand in tap water
+
+public_health_engineering/supply_timing/irregular_hours:
+  - supply time badalta hai
+  - paani ka time badalta
+  - पानी का अनियमित समय
+  - पानी का समय बदलता
+  - irregular water hours
+
+public_health_engineering/supply_timing/low_duration:
+  - paani thodi der aata
+  - पानी थोड़ी देर आता
+  - supply ends too soon
+
+public_health_engineering/billing_connection/incorrect_bill:
+  - paani ka bill galat
+  - पानी का बिल गलत
+  - wrong water bill
+
+public_health_engineering/billing_connection/connection_delay:
+  - nal connection pending
+  - paani connection pending
+  - नल कनेक्शन लंबित
+  - water connection delayed
+
+public_health_engineering/billing_connection/meter_fault:
+  - paani ka meter kharab
+  - पानी का मीटर खराब
+  - जल मीटर खराब
+  - broken water meter
+
+municipal_services/street_lighting/dead_lamp:
+  - ek streetlight band
+  - एक सड़क बत्ती बंद
+  - single streetlight out
+
+municipal_services/street_lighting/flickering:
+  - street light blink
+  - streetlight flickering
+  - स्ट्रीट लाइट टिमटिमा रही
+
+municipal_services/street_lighting/outage:
+  - sab streetlights band
+  - saari street lights band
+  - सारी सड़क बत्तियाँ बंद
+  - सभी स्ट्रीट लाइटें बंद
+  - all streetlights out

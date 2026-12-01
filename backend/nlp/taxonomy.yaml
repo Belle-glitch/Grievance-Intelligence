@@ -1,0 +1,271 @@
+departments:
+  public_health_engineering:
+    label: {en: Public health engineering, hi: लोक स्वास्थ्य यांत्रिकी}
+    description:
+      en: Public drinking water and related infrastructure, deliveries, connections, and charges.
+      hi: सार्वजनिक पेयजल, उसकी आपूर्ति और व्यवस्था, कनेक्शन और शुल्क से जुड़ी सेवाएँ।
+    examples:
+      en: [Request repair of a public water source, Report a drinking water problem]
+      hi: [सार्वजनिक जल स्रोत की मरम्मत कराएँ, पेयजल से जुड़ी शिकायत दर्ज करें]
+    services:
+      handpump:
+        label: {en: Handpump, hi: हैंडपंप}
+        description:
+          en: Faults or reduced water availability at a manually operated communal handpump.
+          hi: हाथ से चलने वाले सार्वजनिक हैंडपंप में खराबी या उससे पानी कम मिलना।
+        examples:
+          en: [Inspect the communal handpump, Fix the bore handpump]
+          hi: [मोहल्ले के हैंडपंप की जाँच करें, बोर का हैंडपंप ठीक कराएँ]
+        issues:
+          no_water:
+            label: {en: No water from handpump, hi: हैंडपंप से पानी नहीं}
+            description:
+              en: The handpump can be operated but delivers no water at all.
+              hi: हैंडपंप चला सकते हैं, लेकिन उससे एक भी बूंद पानी नहीं निकलता।
+            examples:
+              en: [The hand pump is completely dry, Nothing comes out after pumping repeatedly]
+              hi: [हैंडपंप चलाने पर भी पानी नहीं निकला, हैंडपंप एकदम सूखा पड़ा है]
+              hinglish: [handpump chalane pe paani nahi nikalta, pump se bilkul paani nahi mil raha]
+          low_yield:
+            label: {en: Low handpump yield, hi: हैंडपंप से कम पानी}
+            description:
+              en: A working handpump yields a thin stream or takes unusually long to draw a container of water.
+              hi: हैंडपंप चल रहा है लेकिन बहुत हल्की धार आती है और बर्तन भरने में अधिक समय लगता है।
+            examples:
+              en: [A trickle comes from the hand pump, We need many strokes to collect a little water]
+              hi: [हैंडपंप से थोड़ा थोड़ा पानी निकलता है, एक बाल्टी भरने में बहुत देर लगती है]
+              hinglish: [handpump ki dhaar bahut halki hai, pump se balti mushkil se bharti hai]
+          mechanical_failure:
+            label: {en: Handpump mechanism failure, hi: हैंडपंप के पुर्जे में खराबी}
+            description:
+              en: The handle, rod, chain, or another moving component of the handpump is damaged or stuck.
+              hi: हैंडपंप का हत्था, रॉड, चेन या चलने वाला कोई और पुर्जा टूट गया है या अटका है।
+            examples:
+              en: [The lever is jammed, A piece of the hand pump handle snapped]
+              hi: [हैंडपंप का लीवर फँस गया है, हैंडपंप की चेन टूट गई]
+              hinglish: [handpump ka handle atak gaya hai, pump ka rod toot gaya]
+      pipeline:
+        label: {en: Pipeline, hi: पाइपलाइन}
+        description:
+          en: Faults in piped water distribution such as leaking joints, ruptures, and weak pressure.
+          hi: पाइप से पानी के वितरण में रिसाव, पाइप फटना या कम दबाव जैसी खराबियाँ।
+        examples:
+          en: [Check the distribution main, Inspect the water pipe near our house]
+          hi: [मुख्य जल वितरण पाइप की जाँच करें, घर के पास वाली पानी की पाइप देखें]
+        issues:
+          leak:
+            label: {en: Pipeline leak, hi: पाइपलाइन में रिसाव}
+            description:
+              en: Water escapes slowly or steadily through a small crack, seal, or joint in the pipeline.
+              hi: पाइपलाइन के जोड़, सील या छोटी दरार से धीरे या लगातार पानी रिसता है।
+            examples:
+              en: [Water drips around a pipe fitting, The supply pipe has a small leak]
+              hi: [पाइप के जोड़ पर बूंदें गिरती हैं, पाइपलाइन में छोटी दरार से पानी रिस रहा है]
+              hinglish: [pipe ke joint se thoda paani tapak raha hai, supply pipe mein chhota leak hai]
+          burst:
+            label: {en: Burst pipeline, hi: पाइपलाइन फटना}
+            description:
+              en: A pipeline rupture releases a large amount of water suddenly or leaves the main broken open.
+              hi: पाइपलाइन अचानक फट गई है और खुले टूटे हिस्से से बड़ी मात्रा में पानी निकल रहा है।
+            examples:
+              en: [The main split and flooded the lane, A broken water pipe is gushing into the street]
+              hi: [मुख्य पाइप फटने से गली में बाढ़ आ गई, टूटी लाइन से पानी तेजी से बह रहा है]
+              hinglish: [main line phat gayi aur sadak bhar gayi, tooti pipe se paani zor se bah raha hai]
+          low_pressure:
+            label: {en: Low pipeline pressure, hi: पाइपलाइन का कम दबाव}
+            description:
+              en: Piped supply is present but weak and may fail to reach upper floors or the far end of the line.
+              hi: पाइप से पानी आता है लेकिन दबाव इतना कम है कि ऊपरी मंजिलों या आखिरी घरों तक नहीं पहुँचता।
+            examples:
+              en: [The pressure at the tap is too weak to reach the first floor, Flow is poor at the far end of the main]
+              hi: [नल का दबाव पहली मंजिल तक पानी नहीं पहुँचा पा रहा, लाइन के छोर पर धार कमजोर है]
+              hinglish: [line ka pressure bahut kam hai, upar ki manzil tak pipe se paani nahi pahunchta]
+      tanker:
+        label: {en: Water tanker, hi: पानी का टैंकर}
+        description:
+          en: Drinking water deliveries made by tanker on a route or against a scheduled booking.
+          hi: तय मार्ग या बुकिंग के अनुसार टैंकर से पेयजल पहुँचाने की सेवा।
+        examples:
+          en: [Check the tanker booking, Confirm the mobile water delivery stop]
+          hi: [टैंकर की बुकिंग देखें, पानी की गाड़ी के ठहरने की जगह बताएं]
+        issues:
+          missed_delivery:
+            label: {en: Missed tanker delivery, hi: टैंकर नहीं पहुँचा}
+            description:
+              en: The booked tanker does not visit the delivery point or omits a promised stop.
+              hi: बुक किया गया टैंकर वितरण स्थल पर आता ही नहीं या तय ठहराव छोड़ देता है।
+            examples:
+              en: [The tanker never came to our stop, The driver left our lane off the route today]
+              hi: [आज टैंकर हमारे मोहल्ले में नहीं आया, पानी की गाड़ी ने हमारा ठहराव छोड़ दिया]
+              hinglish: [tanker ka intezar kiya par gaadi aayi hi nahi, paani tanker ne hamara stop chhod diya]
+          late_delivery:
+            label: {en: Late tanker delivery, hi: टैंकर देर से पहुँचा}
+            description:
+              en: The tanker eventually delivers water but arrives later than its promised slot.
+              hi: टैंकर पानी लेकर पहुँचता है लेकिन निर्धारित बारी बीत जाने के बाद आता है।
+            examples:
+              en: [The tanker came well after the booked time, The morning water truck only turned up at night]
+              hi: [पानी का टैंकर तय समय के बहुत बाद पहुँचा, सुबह की गाड़ी रात को पानी लेकर आई]
+              hinglish: [tanker bahut der se pohancha, morning ki paani wali gaadi shaam ko aayi]
+          insufficient_volume:
+            label: {en: Insufficient tanker water, hi: टैंकर में पर्याप्त पानी नहीं}
+            description:
+              en: A tanker arrives but carries too little water to supply the intended households.
+              hi: टैंकर पहुँचता है, लेकिन उसमें तय घरों को बाँटने के लिए पर्याप्त पानी नहीं होता।
+            examples:
+              en: [The tanker was nearly empty on arrival, Water ran out before the waiting houses got any]
+              hi: [आते वक्त टैंकर में बहुत कम पानी था, सारे घड़े भरने से पहले टैंकर खाली हुआ]
+              hinglish: [tanker ka paani baantne se pehle khatam ho gaya, gaadi mein sab gharo ke liye kam paani tha]
+      water_quality:
+        label: {en: Water quality, hi: पानी की गुणवत्ता}
+        description:
+          en: Changes in drinking water appearance, smell, or visible solid material.
+          hi: पेयजल के रंग, गंध या उसमें दिखाई देने वाले ठोस कणों से जुड़ी शिकायतें।
+        examples:
+          en: [Test the tap water, Check drinking water contamination]
+          hi: [नल के पानी की जाँच करें, पीने के पानी में गंदगी की शिकायत]
+        issues:
+          discoloration:
+            label: {en: Discoloured water, hi: पानी का बदला रंग}
+            description:
+              en: Drinking water has an unusual colour or cloudy appearance.
+              hi: पीने के पानी का रंग असामान्य है या वह मटमैला दिखता है।
+            examples:
+              en: [The water coming out of the tap looks reddish, The drinking water has gone murky]
+              hi: [नल का पानी लालिमा लिए है, घर में मटमैला पानी आ रहा है]
+              hinglish: [nal ke paani ka rang badal gaya, peene ka paani laal bhura dikh raha hai]
+          foul_smell:
+            label: {en: Foul-smelling water, hi: पानी में बदबू}
+            description:
+              en: Drinking water has an unpleasant, rotten, or sewage-like smell.
+              hi: पेयजल से तेज बदबू, सड़ी हुई गंध या नाली जैसी गंध आती है।
+            examples:
+              en: [Our drinking water has a sewage odour, The water smells rotten even in a clean glass]
+              hi: [पीने के पानी से नाले जैसी बदबू आती है, गिलास में भी पानी से सड़ांध आती है]
+              hinglish: [nal ke paani se badbu aa rahi hai, peene ke paani mein gutter wali smell hai]
+          sediment:
+            label: {en: Sediment in water, hi: पानी में तलछट}
+            description:
+              en: Water carries visible sand, dirt, or small particles that may settle out or clog a filter.
+              hi: पानी में रेत, मिट्टी या छोटे कण दिखाई देते हैं, जो नीचे बैठ सकते हैं या छननी रोक सकते हैं।
+            examples:
+              en: [Sand gathers at the bottom of the glass, Tap water brings gritty particles into the filter]
+              hi: [गिलास की तली में बारीक रेत बैठ जाती है, पानी के साथ मिट्टी के कण दिख रहे हैं]
+              hinglish: [paani ke neeche ret baith jaati hai, paani mein mitti ke dane dikhte hain]
+      supply_timing:
+        label: {en: Water supply timing, hi: जलापूर्ति का समय}
+        description:
+          en: When piped water arrives and how consistently it runs during a scheduled supply window.
+          hi: पाइप का पानी कब आता है और तय बारी में कितनी देर लगातार चलता है।
+        examples:
+          en: [Confirm the next municipal water slot, Review the tap-water schedule]
+          hi: [पानी की अगली बारी बताएं, नल से पानी आने की समय-सारणी देखें]
+        issues:
+          irregular_hours:
+            label: {en: Irregular supply hours, hi: जलापूर्ति का अनियमित समय}
+            description:
+              en: The start time of piped supply varies unexpectedly from one day or scheduled slot to the next.
+              hi: पाइप से पानी आने का समय रोज या हर तय बारी में बिना सूचना बदल जाता है।
+            examples:
+              en: [The tap starts at a different time every morning, Nobody can predict when the mains water starts]
+              hi: [नल रोज अलग वक्त पर चालू हो रहा है, पानी किस समय आएगा पता नहीं चलता]
+              hinglish: [paani aane ka time har din alag hai, supply ka koi fixed schedule nahi hai]
+          interruption:
+            label: {en: Supply interrupted mid-slot, hi: बारी के बीच में जलापूर्ति बाधित}
+            description:
+              en: Piped water flow repeatedly cuts out after it begins during a scheduled supply period.
+              hi: तय बारी के दौरान पाइप से चालू हुआ पानी बीच में अचानक या बार-बार बंद हो जाता है।
+            examples:
+              en: [The water stops and starts before the slot ends, The supply cuts off and resumes in the middle]
+              hi: [तय समय के बीच में नल बार-बार रुकता है, पानी बीच में बंद हो जाता है फिर आने लगता है]
+              hinglish: [supply slot ke beech paani baar baar rukta hai, nal chalu hokar beech mein band ho gaya]
+          low_duration:
+            label: {en: Short supply window, hi: जलापूर्ति की बहुत छोटी अवधि}
+            description:
+              en: Piped water runs for less time than the scheduled duration, even if the flow is steady while it is on.
+              hi: पानी लगातार आता है लेकिन तय अवधि से बहुत कम देर में जलापूर्ति पूरी तरह खत्म हो जाती है।
+            examples:
+              en: [Water runs for five minutes instead of thirty, The tap shuts off too soon to fill the containers]
+              hi: [आधे घंटे की जगह पाँच मिनट पानी चलता है, नल का समय इतना कम है कि बर्तन नहीं भरते]
+              hinglish: [paani sirf paanch minute ke liye aata hai, poora supply slot nahi milta]
+      billing_connection:
+        label: {en: Water billing and connections, hi: पानी का बिल और कनेक्शन}
+        description:
+          en: Water account charges, connection commissioning, and meter operation.
+          hi: पानी के खाते के शुल्क, कनेक्शन लगाने और मीटर चलने से जुड़ी सेवाएँ।
+        examples:
+          en: [Check my water account, Review the connection request and meter record]
+          hi: [पानी का खाता देखें, कनेक्शन अर्जी और मीटर का रिकॉर्ड जाँचें]
+        issues:
+          incorrect_bill:
+            label: {en: Incorrect water bill, hi: पानी का गलत बिल}
+            description:
+              en: A water bill includes an incorrect amount, duplicate charges, or a payment shown as unpaid.
+              hi: पानी के बिल में गलत रकम, दोहरा शुल्क या चुकाई हुई राशि बकाया दिखाई गई है।
+            examples:
+              en: [The water bill counts the same fee twice, A paid charge showed up again on the bill]
+              hi: [पानी के बिल में वही शुल्क दो बार लगा है, जमा रकम फिर से बकाया दिखा रहे हैं]
+              hinglish: [paani ka bill galat amount dikha raha hai, jama kiya paisa bill mein baaki likha hai]
+          connection_delay:
+            label: {en: Delayed water connection, hi: पानी का कनेक्शन लगाने में देरी}
+            description:
+              en: The requested water connection is still awaiting installation or activation.
+              hi: पानी का नया कनेक्शन लगाने या चालू करने का आवेदन अब तक लंबित है।
+            examples:
+              en: [Weeks after applying we still have no new connection, Nobody has installed the paid-for water connection]
+              hi: [कई हफ्ते पहले आवेदन दिया था लेकिन कनेक्शन नहीं लगा, शुल्क जमा करने पर भी नया नल नहीं जोड़ा गया]
+              hinglish: [paani connection lagne ka intezar hai, fees bhar di par connection ab tak nahi laga]
+          meter_fault:
+            label: {en: Water meter fault, hi: पानी के मीटर में खराबी}
+            description:
+              en: The physical water meter is stuck, damaged, or counting when no water is flowing.
+              hi: पानी का मीटर अटका या टूटा है, या पानी का बहाव बंद होने पर भी गिनती कर रहा है।
+            examples:
+              en: [The meter reading does not move when water runs, The dial turns even with the main valve shut]
+              hi: [पानी चलने पर भी मीटर की रीडिंग नहीं बदलती, वाल्व बंद है फिर भी मीटर चल रहा है]
+              hinglish: [meter ki reading atak gayi, koi nal khula nahi par meter chal raha hai]
+  municipal_services:
+    label: {en: Municipal services, hi: नगरपालिका सेवाएँ}
+    description:
+      en: Local public amenities maintained by the municipality, including street lighting.
+      hi: सड़क की बत्तियों सहित स्थानीय सार्वजनिक सुविधाएँ जिनकी देखभाल नगरपालिका करती है।
+    examples:
+      en: [File a municipal maintenance request, Report a dark public street]
+      hi: [नगरपालिका में रखरखाव का आवेदन दें, सार्वजनिक सड़क पर अंधेरे की सूचना दें]
+    services:
+      street_lighting:
+        label: {en: Street lighting, hi: सड़क की बत्तियाँ}
+        description:
+          en: Single-lamp faults and outages affecting lighting poles on public roads.
+          hi: सार्वजनिक सड़कों पर एक बत्ती की खराबी या कई खंभों की रोशनी बंद होना।
+        examples:
+          en: [Inspect public lamp poles, Repair street lamps at the crossing]
+          hi: [सड़क की बत्ती के खंभों की जाँच करें, चौराहे की बत्तियाँ ठीक करें]
+        issues:
+          dead_lamp:
+            label: {en: Single streetlamp out, hi: सड़क की एक बत्ती बंद}
+            description:
+              en: One streetlamp or one identified pole is out while the surrounding lighting is still working.
+              hi: एक सड़क बत्ती या एक खास खंभे की रोशनी बंद है, जबकि आसपास की बत्तियाँ जल रही हैं।
+            examples:
+              en: [The bulb on the corner pole is dead, One streetlamp by the gate no longer switches on]
+              hi: [मोड़ वाले एक खंभे का बल्ब नहीं जलता, फाटक के पास की एक बत्ती बंद है]
+              hinglish: [sirf kone ke pole ki batti band hai, gali mein ek street lamp nahi jal raha]
+          flickering:
+            label: {en: Flickering streetlamp, hi: सड़क की टिमटिमाती बत्ती}
+            description:
+              en: A public streetlamp blinks, flashes, or repeatedly switches on and off.
+              hi: सड़क की बत्ती टिमटिमाती है या बार-बार अपने आप बुझती और जलती है।
+            examples:
+              en: [The streetlamp flashes on and off every night, The light on the pole keeps blinking]
+              hi: [खंभे की बत्ती हर रात झपकती है, गली की बत्ती बार-बार बुझ जाती है और फिर जलती है]
+              hinglish: [pole ki batti blink kar rahi hai, street light kabhi jalti kabhi bujhti hai]
+          outage:
+            label: {en: Street lighting outage, hi: सड़क की कई बत्तियाँ बंद}
+            description:
+              en: Several adjoining public lighting poles or an entire street-lighting circuit are dark.
+              hi: आसपास के कई सार्वजनिक खंभों या पूरी सड़क की बत्तियों की बिजली बंद है।
+            examples:
+              en: [All the poles along the road are dark, A stretch of public lights went out together]
+              hi: [सड़क के सारे खंभों की बत्तियाँ बंद हैं, कई बत्तियाँ एक साथ बुझ गई हैं]
+              hinglish: [poori sadak ke pole andhere mein hain, sab street lights ek saath band ho gayi]

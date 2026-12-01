@@ -1,0 +1,51 @@
+# All records and geography in this project are synthetic.
+seed: 181
+districts:
+  - Gwalior
+  - Bhind
+  - Morena
+  - Datia
+  - Shivpuri
+date_range:
+  start: '2025-01-06'
+  end: '2026-01-04'
+thresholds:
+  taxonomy_min_confidence: 0.65
+  hotspot_min_repeats: 5
+  hotspot_window_days: 42
+paths:
+  database: data/state/app.sqlite3
+  raw: data/raw
+  processed: data/processed
+  models: data/models
+datagen:
+  sizes:
+    small: 6000
+    full: 60000
+  active_domains: [public_health_engineering, municipal_services]
+  language_weights: {hi: 0.43, en: 0.20, hinglish: 0.37}
+  channel_weights: {phone_transcript: 0.60, web: 0.24, sms: 0.16}
+  service_weights:
+    handpump: 0.20
+    pipeline: 0.17
+    tanker: 0.14
+    water_quality: 0.14
+    supply_timing: 0.16
+    billing_connection: 0.14
+    street_lighting: 0.05
+  planted_pii_rate: 0.25
+  # Monday through Sunday and January through December, respectively.
+  weekday_weights: [1.15, 1.12, 1.08, 1.04, 1.03, 0.81, 0.68]
+  water_month_weights: [0.76, 0.77, 0.89, 1.18, 1.65, 1.68, 1.20, 0.96, 0.92, 0.85, 0.78, 0.76]
+classification:
+  label_noise_rate: 0.05
+  bakeoff_per_stratum: 6
+  ablation_per_stratum: 12
+linking:
+  duplicate_days: 4
+  repeat_days: 30
+  evidence_rows_per_cause_and_style: 20
+analytics:
+  closure_recurrence_days: 21
+  closure_flag_score: 48
+  theme_lookback_weeks: 8

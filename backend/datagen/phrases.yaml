@@ -1,0 +1,273 @@
+# The first clause for each issue and language is its short form.
+domains:
+  public_health_engineering:
+    handpump:
+      no_water:
+        hi: ['नल बंद', 'हैंडपंप चलाने पर बूंद तक नहीं आती', 'गली के हैंडपंप से पानी निकलना बंद है']
+        en: ['dry handpump', 'the handpump gives no water even after priming', 'the communal handpump has run dry']
+        hinglish: ['nal band', 'handpump se ek boond bhi nahi aa rahi', 'gali ka hand pump bilkul band pada hai']
+      low_yield:
+        hi: ['पंप में धार कम', 'काफी देर हैंडपंप चलाने पर बस कटोरी भर पानी मिलता है', 'हैंडपंप की धार अचानक बहुत कम हो गई है']
+        en: ['weak pump flow', 'the handpump only produces a thin trickle', 'one bucket takes ten minutes at the handpump']
+        hinglish: ['pump slow hai', 'handpump pe balti bharne mein das minute lagte hain', 'pump chal raha hai par paani boond boond aa raha']
+      mechanical_failure:
+        hi: ['हैंडपंप का हत्था टूटा', 'हैंडपंप का हत्था ऊपर ही अटक गया है', 'हैंडपंप की रॉड टूट गई और हत्था खाली घूमता है']
+        en: ['broken pump handle', 'the handpump handle has snapped at the joint', 'the handpump rod bangs and the lever will not move']
+        hinglish: ['pump ka handle tuta', 'handpump ka handle kharab hai aur rod bhi hilti hai', 'pump ki chain nikal gayi ab handle free ghoom raha hai']
+    pipeline:
+      leak:
+        hi: ['पाइप टपक रहा', 'पाइपलाइन के जोड़ से लगातार पानी रिस रहा है', 'पाइपलाइन के नीचे सड़क हर समय गीली रहती है']
+        en: ['pipe joint leak', 'water keeps seeping from a pipeline joint', 'a leaking pipeline has soaked the verge beside the road']
+        hinglish: ['pipe leak hai', 'pipeline ke joint se paani tapak raha hai', 'pipe ka connector leak karta hai aur gali geeli rehti hai']
+      burst:
+        hi: ['पाइप फट गई', 'मुख्य पाइपलाइन फट गई और सड़क पर पानी भर गया है', 'टूटी पाइपलाइन से पानी फव्वारे की तरह निकल रहा है']
+        en: ['water main burst', 'the pipeline burst and water is flooding the road', 'a pipe has split wide open near the crossing']
+        hinglish: ['main pipe phat gayi', 'main pipeline burst ho gaya sadak pe paani bhar gaya', 'pipe phatne se chowk par fountain jaisa paani nikal raha']
+      low_pressure:
+        hi: ['पाइप में दबाव कम', 'पाइपलाइन का दबाव इतना कम है कि ऊपर की मंजिल सूखी है', 'नई पाइपलाइन से आते पानी की धार घट गई है']
+        en: ['low pipe pressure', 'the pipeline pressure has dropped below what the upper floors need', 'water barely reaches houses at the end of the pipeline']
+        hinglish: ['line pressure low', 'pipeline ka pressure kam hai upar wale floor me paani nahi chadhta', 'line ke aakhri ghar par pressure bahut low aa raha hai']
+    tanker:
+      missed_delivery:
+        hi: ['टैंकर नहीं आया', 'तय बारी पर पानी का टैंकर आया ही नहीं', 'टैंकर की पर्ची मिली है पर गली में गाड़ी नहीं आई']
+        en: ['tanker missed stop', 'the tanker skipped our scheduled stop altogether', 'the tanker never arrived even though the route sheet promised it']
+        hinglish: ['tanker nahi aya', 'list mein naam tha par tanker aaj bhi nahi aaya', 'baaki stop cover hue hamari gali tanker skip kar gaya']
+      late_delivery:
+        hi: ['टैंकर बहुत लेट', 'पानी का टैंकर निर्धारित समय से कई घंटे बाद आया', 'टैंकर शाम को पहुंचा जबकि सुबह का समय लिखा था']
+        en: ['tanker arrived late', 'the tanker arrived hours after the published time', 'the tanker reached us in the evening after a morning slot']
+        hinglish: ['tanker late hai', 'tanker ka morning slot tha shaam ko aaya', 'tanker itna late pahuncha ki log line se ghar chale gaye']
+      insufficient_volume:
+        hi: ['टैंकर में पानी कम', 'टैंकर में इतना कम पानी था कि आधी कतार खाली लौट गई', 'टैंकर दो घरों के बाद ही खाली हो गया']
+        en: ['tanker ran empty', 'the tanker ran out of water before half the queue was served', 'there is too little volume allotted on each tanker stop']
+        hinglish: ['tanker aadha khali', 'tanker mein paani kam tha aadhi line ko nahi mila', 'do gali serve karke tanker empty ho gaya hamara number nahi aaya']
+    water_quality:
+      discoloration:
+        hi: ['भूरा पानी', 'नल से चाय जैसा भूरा पानी निकल रहा है', 'पीने के पानी का रंग पीला हो गया है']
+        en: ['brown tap water', 'tap water comes out tea brown every morning', 'the drinking water has turned cloudy yellow']
+        hinglish: ['paani peela hai', 'tap ka paani chai jaisa brown dikh raha', 'paani ka colour peela ho gaya ghar mein peene layak nahi']
+      foul_smell:
+        hi: ['पानी में बदबू', 'नल के पानी से नाली जैसी गंध आ रही है', 'बाल्टी भरते ही पानी से सड़ी गंध उठती है']
+        en: ['water smells foul', 'the tap water smells like a drain even after running it', 'each fresh bucket of tap water has a rotten smell']
+        hinglish: ['badbu wala paani', 'paani mein naali wali smell hai nal thodi der chalaya fir bhi', 'balti bhari to paani se smell aa gayi']
+      sediment:
+        hi: ['पानी में रेत', 'बाल्टी के तल में रेत और कण जमा हो रहे हैं', 'नल के पानी में बारीक मिट्टी तैरती दिख रही है']
+        en: ['grit in water', 'sand settles at the bottom of the bucket of tap water', 'the water has fine grit that collects in the filter']
+        hinglish: ['paani mein ret', 'balti ke neeche ret jamti hai har baar paani bharne par', 'filter mein paani ke saath mitti aa rahi hai']
+    supply_timing:
+      irregular_hours:
+        hi: ['पानी का समय बदला', 'पानी आने का समय रोज बिना सूचना बदल जाता है', 'नल कभी सुबह तो कभी रात में चलता है और तय समय पता नहीं']
+        en: ['unpredictable water hours', 'the water supply starts at a different hour every day', 'the public supply time keeps shifting without any notice']
+        hinglish: ['supply time badalta hai', 'supply ka time roz change ho raha pata nahi kab nal khole', 'kabhi subah kabhi raat paani aata schedule fix karo']
+      interruption:
+        hi: ['बीच में पानी बंद', 'नल में पानी आते-आते शाम को अचानक बंद हो जाता है', 'तय समय में भी पानी का बहाव बार बार रुकता है']
+        en: ['supply keeps cutting out', 'the evening water supply cuts off in the middle of the slot', 'water delivery keeps starting and stopping during the scheduled hours']
+        hinglish: ['supply beech me band', 'supply shaam ko beech mein cut ho jati hai jab balti bharti hai', 'slot ke beech paani aata aur fir ekdam ruk jata']
+      low_duration:
+        hi: ['सिर्फ कुछ मिनट पानी', 'पानी मुश्किल से दस मिनट आता है जबकि आधे घंटे की बारी है', 'आपूर्ति शुरू होते ही जल्दी खत्म हो जाती है और बर्तन खाली रहते हैं']
+        en: ['short water supply', 'water is available for only ten minutes of the half-hour slot', 'the supply window has shrunk so much we cannot fill a bucket']
+        hinglish: ['paani das minute bas', 'half hour slot bolte hain par supply bas das minute aati hai', 'paani bhare usse pehle supply time over ho jata hai']
+    billing_connection:
+      incorrect_bill:
+        hi: ['पानी का बिल गलत', 'पिछली रसीद जमा है फिर भी पानी के बिल में बकाया जोड़ा है', 'इस बार पानी का बिल बिना वजह दोगुना आया है']
+        en: ['water bill is wrong', 'the water bill shows dues that were paid on the last receipt', 'the same charges appear twice on this water bill']
+        hinglish: ['bill galat aaya', 'water bill mein purana paid amount fir add kar diya', 'meter reading same thi par paani bill double aa gaya']
+      connection_delay:
+        hi: ['कनेक्शन अभी लंबित', 'पानी के नए कनेक्शन की फीस देकर भी लाइन नहीं जोड़ी गई', 'नल कनेक्शन का आवेदन मंजूर है मगर काम शुरू नहीं हुआ']
+        en: ['water connection pending', 'the new water connection is pending after the fee was paid', 'the connection application was approved but the line has not been joined']
+        hinglish: ['connection abhi pending', 'new water connection ki fee di par ghar ki line nahi jodi', 'connection approve ho gaya tha abhi tak fitter nahi aaya']
+      meter_fault:
+        hi: ['पानी का मीटर खराब', 'पानी का मीटर नल बंद होने पर भी घूम रहा है', 'पानी के मीटर का अंक अटक गया है और सही रीडिंग नहीं दिखती']
+        en: ['faulty water meter', 'the water meter keeps spinning even with every tap shut', 'the water meter display is stuck and the reading does not change']
+        hinglish: ['water meter kharab', 'sab taps band hain fir bhi water meter ghoom raha', 'meter ke digits atak gaye reading galat aa rahi hai']
+  municipal_services:
+    street_lighting:
+      dead_lamp:
+        hi: ['बत्ती बंद', 'गली के एक खंभे की बत्ती जलना बंद हो गई है', 'मोड़ पर लगी सड़क की बत्ती खराब है और वहां अंधेरा रहता है']
+        en: ['dead streetlight', 'one streetlight at the bend has stopped working', 'the lamp on the corner pole is out every night']
+        hinglish: ['gali light band', 'gali ke kone ka streetlight kharab hai', 'sirf mod wala pole ka lamp nahi jalta']
+      flickering:
+        hi: ['बत्ती झपकती है', 'खंभे की बत्ती रात भर बार बार बुझती और जलती है', 'गली की बत्ती स्थिर नहीं है और बहुत तेजी से झपक रही है']
+        en: ['streetlight flickers', 'the streetlight flickers rapidly through the evening', 'the pole lamp keeps flashing on and off']
+        hinglish: ['light blink karti', 'pole ki light raat bhar blink karti rehti hai', 'streetlight on off ho raha hai pure time']
+      outage:
+        hi: ['पूरी सड़क अंधेरी', 'मुख्य सड़क के कई खंभों की बत्तियां एक साथ बंद हैं', 'गली में एक भी सार्वजनिक बत्ती नहीं जल रही है']
+        en: ['all lane lights out', 'all streetlights across the lane went dark at once', 'the whole road has been without street lighting for several nights']
+        hinglish: ['sab streetlights band', 'saare pole ek saath band ho gaye poori gali andheri hai', 'main road par ek bhi street light nahi chal rahi']
+
+templates:
+  hi:
+    normal:
+      notice: '{opener}। {location} में {issue}। {request}।'
+      account: '{time} से {location} की यही स्थिति है कि {issue}। {impact}।'
+      record: 'स्थान {location}। समस्या यह है कि {issue}। {time} देखा गया।'
+      neighbours: 'हमारे पड़ोस में {issue}। जगह {location} है। बाकी घरों ने भी बताया।'
+      question: '{location} में {issue}। इसकी जांच कौन करेगा? {request}।'
+      repeat: 'फिर से शिकायत दर्ज करनी है। {issue}। {location} में {time} से दिक्कत है।'
+      observer: '{time} ध्यान गया, {location} में {issue}। {impact}। {request}।'
+      transcript: '{opener}। यह {location} की शिकायत है। यहां {issue}।'
+      enquiry: 'अगर यह शिकायत यहां दर्ज होती है तो बता दें। {location} में {issue}।'
+      queue: '{location} में लोग इंतजार कर रहे थे। वहां {issue}। {impact}।'
+      note: '{issue}। यही बात {time} भी कही थी। स्थान {location}।'
+      request: '{request}। मामला {location} का है जहां {issue}।'
+      interruption: 'बीच में फोन कट गया था। बात यह थी कि {location} में {issue}।'
+      witness: 'पहले लगा केवल हमारे घर में है। {location} में जाकर देखा तो {issue}।'
+      uncertain: 'सही विभाग पता नहीं, पर {location} में {issue}। कौन देखेगा?'
+      location: 'पता {location} का है। उधर {issue}। {time} से आस पड़ोस परेशान है।'
+      followup: '{opener}। {time} बताया था कि {issue}। {location} में अभी भी वही हाल है।'
+      update: 'आज का हाल यह है। {location} में {issue}। {request}।'
+      impact: '{impact}। कारण यह है कि {location} में {issue}।'
+      pending: 'जांच की खबर नहीं आई। {location} में {time} से {issue}।'
+    short:
+      plain: '{brief}'
+      request: 'जरा देखो {brief}।'
+      again: 'फिर वही {brief}।'
+      quick: '{brief} अभी।'
+      report: 'शिकायत दर्ज करें {brief}।'
+      ask: '{brief} कब ठीक होगा?'
+  en:
+    normal:
+      notice: '{opener}. At {location}, {issue}. {request}.'
+      account: 'It has been like this since {time} in {location}. In short, {issue}.'
+      record: 'Reporting from {location}. Observed {time} that {issue}. {impact}.'
+      neighbours: 'Several of us in {location} have the same problem. For example, {issue}.'
+      question: 'Who is covering {location}? We need someone here because {issue}.'
+      repeat: 'This is a fresh report for {location}: {issue}. I saw it again {time}.'
+      observer: 'I was passing by {location} {time} and noticed that {issue}. {request}.'
+      transcript: '{opener}. I am calling from {location}. The problem is that {issue}.'
+      enquiry: 'Can this be logged under {location}? The issue is straightforward: {issue}.'
+      queue: 'We waited at {location} before leaving. What happened is that {issue}.'
+      note: 'Following up on what I sent {time} about {location}. It appears {issue}.'
+      request: '{request}. This is for {location}, where {issue}.'
+      interruption: 'I could not get through on the phone. For {location}, please record that {issue}.'
+      witness: 'Initially I thought it was only my house. But I checked {location} and {issue}.'
+      uncertain: 'I may have selected the wrong category. It is {location} and {issue}.'
+      location: 'The exact area is {location}. Since {time}, {issue}. {impact}.'
+      followup: '{opener}. We reported {time} that {issue}. Please update the record for {location}.'
+      update: 'Here is what we are seeing at {location} now: {issue}. {request}.'
+      impact: '{impact}. The problem in {location} is that {issue}.'
+      pending: 'I have no update on the inspection yet. At {location}, {issue}.'
+    short:
+      plain: '{brief}'
+      request: 'Please check {brief}.'
+      again: 'Same issue again: {brief}.'
+      quick: '{brief}, urgent.'
+      report: 'Report: {brief}.'
+      ask: '{brief}. ETA for a fix?'
+  hinglish:
+    normal:
+      notice: '{opener}. {location} mein {issue}. {request}.'
+      account: 'Bas {time} se same scene hai {location} side, {issue}. {impact}.'
+      record: 'Location {location} hai. Note karo {issue}. {time} se ye dikkat hai.'
+      neighbours: 'Pados ke log bhi bol rahe. {location} mein {issue}. Ab koi dekh lo.'
+      question: 'Kaun handle karta hai {location} ki complain? Idhar {issue}. {request}.'
+      repeat: 'Phir se msg bhejna pada. {issue}. Yeh {location} ka hai, {time} bhi hua.'
+      observer: '{time} udhar gaya to dekha {issue}. {location} wali complaint hai. {impact}.'
+      transcript: '{opener}. Main {location} se baat kar raha hu. Idhar {issue}.'
+      enquiry: 'Isko {location} ke naam se register kar sakte? Actual issue ye hai ki {issue}.'
+      queue: '{location} par sab wait karte rahe. Udhar {issue}. {impact}.'
+      note: '{issue}. Iske bare mein {time} ko bhi bataya tha. Area {location}.'
+      request: '{request}. {location} ka matter hai, waha {issue}.'
+      interruption: 'Call bich mein cut hui thi. Bata raha tha ki {location} mein {issue}.'
+      witness: 'Pehle laga bas mera ghar hai. Fir {location} side dekha ki {issue}.'
+      uncertain: 'Category sure nahi hai. Point ye hai ki {location} mein {issue}.'
+      location: 'Pata {location} likh lo. {time} se idhar {issue}. Jaldi batana.'
+      followup: '{opener}. Baat ye thi ki {issue}. {location} wala ticket check karo.'
+      update: 'New update {location} ka: {issue}. {request}.'
+      impact: '{impact}. {location} pe dikkat yeh hai ke {issue}.'
+      pending: 'Visit ka kuch update nahi hai. Abhi bhi {location} mein {issue}.'
+    short:
+      plain: '{brief}'
+      request: 'pls dekho {brief}'
+      again: 'fir se {brief}'
+      quick: '{brief} abhi'
+      report: 'complaint likho {brief}'
+      ask: '{brief} kab theek hoga?'
+
+fragments:
+  hi:
+    phone: ['हेलो जी सुनिए', 'एक शिकायत लिख लीजिए', 'जी मैं फोन पर बता रही हूं']
+    web: ['कृपया इस रिपोर्ट को दर्ज करें', 'नई समस्या की सूचना', 'ऑनलाइन आवेदन के साथ लिख रहा हूं']
+    sms: ['जल्दी देखें', 'शिकायत संदेश', 'कृपया जवाब दें']
+    time: ['कल सुबह', 'पिछले हफ्ते', 'परसों शाम', 'रविवार को', 'तीन दिन पहले', 'आज सुबह']
+    impact: ['आस पड़ोस के लोग परेशान हैं', 'रोज का काम रुक रहा है', 'बार बार चक्कर लग रहे हैं', 'इससे बुजुर्गों को दिक्कत है', 'सबको अपने काम से छुट्टी लेनी पड़ती है']
+    request: ['कृपया मौके की जांच करें', 'ठीक होने का समय बता दें', 'शिकायत का नंबर भेज दीजिए', 'इस बार जांच के बाद ही बंद करें', 'टीम भेजने की तारीख बताएं']
+    numbers: ['आज {mixed} घर वाले पूछ रहे थे।', 'कहा था {mixed} बजे तक जवाब देंगे।', 'पुराने रजिस्टर में {mixed} नंबर लिखा था।']
+    digression:
+      - 'वैसे आज मंडी जल्दी बंद हो गई थी और लौटते समय बस भी देर से मिली।'
+      - 'स्कूल की छुट्टी होते ही रास्ते में बहुत भीड़ थी, वहां रुक कर बात नहीं हो सकी।'
+      - 'कल बिजली भी चली गई थी, उसका आवेदन अलग से दे दिया है।'
+      - 'गली में शादी का पंडाल लगा है, आने जाने का रास्ता बदल गया है।'
+      - 'पुरानी पर्ची घर में रखी थी पर सामान हटाने के बाद मिल नहीं रही।'
+      - 'फोन में आवाज साफ नहीं आ रही थी, इसलिए अब लिखकर भेज रही हूं।'
+    return_to_issue: ['खैर मुख्य समस्या वही है, कृपया देख लें।', 'किसी और की बात नहीं कर रही, इसी काम का जवाब चाहिए।', 'रास्ते वाली बात बस पहचान के लिए बताई।']
+  en:
+    phone: ['Hello, can you take down a report', 'I am calling about a local service', 'Sorry, the first call dropped']
+    web: ['Submitting a service report', 'Adding details to my online request', 'Please log this under our area']
+    sms: ['Please check', 'Quick report', 'Please confirm receipt']
+    time: ['yesterday morning', 'the weekend', 'last Tuesday', 'the evening round', 'three days ago', 'early this morning']
+    impact: ['Several households have raised it', 'Daily work gets held up', 'We have been making extra trips', 'The older residents are having trouble', 'It is getting hard to plan around it']
+    request: ['Please arrange an inspection', 'Could you give us a repair date', 'Send the complaint number if possible', 'Please verify it on site before closing', 'Let us know when a team will come']
+    numbers: ['Around {mixed} homes are asking for an update.', 'The message said they would reply by {mixed}.', 'The number on the previous slip was {mixed}.']
+    digression:
+      - 'I only saw the missed call after coming home from the market, and the bus was late as well.'
+      - 'School had just let out and the road was too crowded to stop and talk.'
+      - 'There was also a power cut yesterday, which we reported on a separate form.'
+      - 'A wedding tent is up in the lane this week so you have to approach from the other side.'
+      - 'I kept the old slip in a drawer but it must have moved while we were clearing the room.'
+      - 'The first time I rang I could hear the queue announcement but nobody could hear me.'
+    return_to_issue: ['Anyway, please keep this request open until someone checks it.', 'The bus is just background. I need a response on the issue above.', 'That is all I can remember from the visit. Please check the issue.']
+  hinglish:
+    phone: ['Hello ji ek baat note karo', 'Ji phone se complaint likhwa raha hun', 'Call pe awaz clear hai kya']
+    web: ['Online request dal raha hun', 'Is details ko form mein note karna', 'Portal pe area select nahi ho raha']
+    sms: ['pls check karo', 'short msg hai', 'reply kar dena']
+    time: ['kal subah', 'pichle Sunday', 'parso shaam', 'weekend', 'teen din pehle', 'aaj subah']
+    impact: ['mohalla pareshaan hai', 'daily ka kaam ruk raha', 'logon ko extra chakkar lagana pad raha hai', 'buzurg log bahut pareshan ho rahe hain', 'kaam se time nikalna mushkil hai']
+    request: ['kripya visit arrange kar do', 'repair ka time bata do', 'complaint number bhejna', 'site check karke close karna', 'kab team aayegi confirm karo']
+    numbers: ['Around {mixed} ghar ke log puch rahe the.', 'Message par {mixed} baje tak ka likha tha.', 'Purani slip ka number {mixed} tha.']
+    digression:
+      - 'Waise aaj mandi se late nikle the aur return ki bus bhi miss ho gayi.'
+      - 'School chhuta tab road kaafi jam thi isliye waha khade hoke baat nahi ho paayi.'
+      - 'Kal light bhi gayi thi but uska form alag se dala hai.'
+      - 'Gali mein shaadi ka tent hai gaadi ko dusri side se ghumana padega.'
+      - 'Old slip ghar par rakhi thi, room ka saman shift kiya ab mil nahi rahi.'
+      - 'Pehle phone pe queue sunai di phir meri awaz kisi ko nahi aayi.'
+    return_to_issue: ['Anyway asli complaint upar wali hai ek baar check kar dena.', 'Pandal se koi issue nahi bas location samjha raha hun.', 'Main wahi service problem bol raha hun, pls update.']
+
+causes:
+  PARTS_MATERIAL_SHORTAGE:
+    hi: ['मिस्त्री ने कहा गोदाम में सही रॉड नहीं है।', 'पिछली बार सील मांगी थी, भंडार से निकली ही नहीं।', 'मौके पर औजार थे मगर बदलने वाला पुर्जा नहीं मिला।']
+    en: ['The fitter said the correct rod was out of stock.', 'The replacement seal never came from the store.', 'The tools arrived, but the team had no replacement part.']
+    hinglish: ['mistri bola store mein rod ka stock khatam hai.', 'seal mangayi thi par godown se issue nahi hui.', 'team ke paas tools the lekin spare part hi nahi tha.']
+  STAFF_VACANCY_NO_VISIT:
+    hi: ['कई दिन हो गए, देखने कोई मिस्त्री नहीं आया।', 'यहां वाले मिस्त्री की जगह अभी खाली बताई।', 'कहा आदमी दूसरी तरफ लगा है, यहां का दौरा नहीं हुआ।']
+    en: ['We have waited several days without a field visit.', 'The local mechanic post is vacant, according to the desk.', 'The only fitter was covering another area and never came here.']
+    hinglish: ['kaafi din ho gaye koi team visit pe nahi aayi.', 'desk bola local mechanic ki post khaali hai.', 'jo fitter hai usko dusri side bheja, idhar nahi aya ab tak.']
+  TEMPORARY_FIX_NOT_PERMANENT:
+    hi: ['पहले उसी जोड़ पर टेप लगाया था, वहीं से फिर खुला।', 'टूटा हिस्सा बदलने की जगह मिट्टी भरकर चले गए।', 'पिछले पखवाड़े का पैबंद उसी जगह उखड़ गया।']
+    en: ['The tape put on this same joint last time has peeled away.', 'They packed around the crack without replacing the damaged run.', 'The same patch put on a fortnight ago has failed again.']
+    hinglish: ['pichli baar wahi joint tape se band kiya, fir khul gaya.', 'damaged piece replace nahi kiya sirf mitti daba ke chale gaye.', 'do hafte pehle ka patch wahi se nikal gaya.']
+  CONTRACTOR_PAYMENT_DELAY:
+    hi: ['ठेकेदार ने काम शुरू किया था, भुगतान रुकने पर लोग लौट गए।', 'खुदाई पड़ी है, बाकी काम बिल निकलने के बाद होगा ऐसा कहा।', 'पिछला भुगतान बाकी है इसलिए ठेके की टीम वापस नहीं आई।']
+    en: ['Work started, but the contractor stopped sending the crew while a payment was held.', 'The trench is open and they said work will resume after the bill clears.', 'The contract crew has not returned because its previous invoice is unpaid.']
+    hinglish: ['contractor ne kaam start kiya tha payment atki to log chale gaye.', 'khudai karke chhod diya bill clear hone pe aayenge bola.', 'purana payment pending hai isliye theke ki team nahi lauti.']
+  ROUTING_JURISDICTION_PINGPONG:
+    hi: ['दोनों दफ्तर एक दूसरे का क्षेत्र बता रहे हैं।', 'शिकायत पहले जल शाखा फिर वार्ड कार्यालय फिर वापस भेजी गई।', 'सीमा वाले मोहल्ले की फाइल कई बार इधर से उधर गई।']
+    en: ['Both offices keep saying the address belongs to the other team.', 'The ticket went to the water desk, the ward desk, and back again.', 'The report for this boundary lane has been reassigned repeatedly.']
+    hinglish: ['dono office bolte hain address dusre ke area mein hai.', 'ticket water desk se ward office aur fir wapas gaya.', 'boundary wali gali ki complaint har baar idhar udhar transfer ho rahi.']
+  INFRA_AGEING_CAPACITY:
+    hi: ['पुरानी लाइन गर्मियों में शाम का दबाव नहीं संभाल पाती।', 'पुराना वाल्व पूरी तरह खोलने पर भी आखिरी गली तक पानी नहीं जाता।', 'नई बस्ती जुड़ गई, सप्लाई अब भी उसी छोटी पुरानी लाइन से है।']
+    en: ['The old main cannot hold pressure in the summer evening slot.', 'Even with the old valve fully open, the end of the lane has no flow.', 'More homes were added but they still share the same narrow old line.']
+    hinglish: ['purani line garmi ki evening supply ka pressure nahi sambhalti.', 'old valve full open hai fir bhi last gali tak flow nahi.', 'nayi colony bhi jod di supply abhi bhi wahi choti purani line se hai.']
+  CLOSURE_WITHOUT_VERIFICATION:
+    hi: ['बंद होने का संदेश आया, किसी ने मौके पर जांच नहीं की।', 'निस्तारण लिखा है लेकिन किसी ने पूछा तक नहीं कि ठीक हुआ।', 'रिपोर्ट बंद दिख रही है, वहां कोई आया ही नहीं।']
+    en: ['I got a resolved message before anyone checked the site.', 'Nobody called to confirm it worked, but the report is marked fixed.', 'The ticket shows closed even though no one turned up.']
+    hinglish: ['resolved ka sms aaya koi site par check karne nahi aaya.', 'fixed mark kar diya phone pe bhi confirm nahi kiya.', 'ticket close dikh raha but kisi ne aake test nahi kiya.']
+  CITIZEN_COMMUNICATION_GAP:
+    hi: ['बारी का समय बदल गया पर हमें सूचना नहीं मिली।', 'चालक ने नया रास्ता लिया, सूची अभी पुराने रास्ते की लगी है।', 'दफ्तर में अलग समय बताया, पर्ची पर अभी भी पुराना समय है।']
+    en: ['The schedule changed without notice to our lane.', 'The driver used a new route but the posted list still shows the old one.', 'The desk quotes a different time from the one printed on our slip.']
+    hinglish: ['slot change hua par hume koi msg nahi mila.', 'driver naya route le raha list par abhi bhi old route hai.', 'desk par alag time bola slip par purana schedule hai.']
+
+noise_weights:
+  hi: {clean: 0.40, spelling_variant: 0.07, dropped_matra: 0.09, typo: 0.07, sms: 0.07, mixed_numerals: 0.08, punctuation: 0.07, short: 0.07, rambling: 0.08}
+  en: {clean: 0.46, spelling_variant: 0.06, typo: 0.09, sms: 0.07, mixed_numerals: 0.04, punctuation: 0.06, all_caps: 0.05, short: 0.08, rambling: 0.09}
+  hinglish: {clean: 0.34, spelling_variant: 0.13, typo: 0.08, sms: 0.10, mixed_numerals: 0.07, punctuation: 0.06, all_caps: 0.06, short: 0.08, rambling: 0.08}

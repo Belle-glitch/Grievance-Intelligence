@@ -1,0 +1,210 @@
+profiles:
+  parts:
+    evidence_code: PARTS_MATERIAL_SHORTAGE
+    repeat_probability: 0.54
+    duplicate_probability: 0.13
+    reopen_probability: 0.60
+    reopen_days: [4, 16]
+    repeat_delay_days: [5, 22]
+    remark_kind: pending_parts
+  vacancy:
+    evidence_code: STAFF_VACANCY_NO_VISIT
+    repeat_probability: 0.45
+    duplicate_probability: 0.21
+    reopen_probability: 0.42
+    first_response_hours: [120, 288]
+    closure_after_response_hours: [36, 168]
+    resolution_probability: 0.84
+    remark_kind: no_visit
+  patch:
+    evidence_code: TEMPORARY_FIX_NOT_PERMANENT
+    repeat_probability: 0.51
+    duplicate_probability: 0.12
+    reopen_probability: 0.53
+    reopen_days: [10, 25]
+    repeat_delay_days: [10, 25]
+    remark_kind: temporary_fix
+  contractor:
+    evidence_code: CONTRACTOR_PAYMENT_DELAY
+    repeat_probability: 0.43
+    duplicate_probability: 0.18
+    reopen_probability: 0.39
+    closure_after_response_hours: [96, 288]
+    remark_kind: work_incomplete
+  routing:
+    evidence_code: ROUTING_JURISDICTION_PINGPONG
+    repeat_probability: 0.45
+    duplicate_probability: 0.18
+    first_response_hours: [30, 96]
+    transfer_probability: 1.0
+    transfer_range: [3, 5]
+    remark_kind: routing
+  fast_closure:
+    evidence_code: CLOSURE_WITHOUT_VERIFICATION
+    repeat_probability: 0.55
+    duplicate_probability: 0.07
+    reopen_probability: 0.48
+    first_response_hours: [0.12, 0.60]
+    closure_after_response_hours: [0.12, 1.20]
+    reopen_days: [1, 10]
+    repeat_delay_days: [2, 12]
+    remark_kind: unverified
+  ageing:
+    evidence_code: INFRA_AGEING_CAPACITY
+    repeat_probability: 0.49
+    duplicate_probability: 0.13
+    reopen_probability: 0.42
+    reopen_days: [2, 16]
+    repeat_delay_days: [2, 12]
+    evening_only: true
+    remark_kind: capacity_issue
+  schedule:
+    evidence_code: CITIZEN_COMMUNICATION_GAP
+    repeat_probability: 0.49
+    duplicate_probability: 0.22
+    reopen_probability: 0.33
+    reopen_days: [1, 5]
+    repeat_delay_days: [1, 5]
+    remark_kind: communication_gap
+  decoy:
+    repeat_probability: 0.015
+    duplicate_probability: 0.055
+    reopen_probability: 0.035
+  recovered:
+    repeat_probability: 0.09
+    duplicate_probability: 0.08
+    reopen_probability: 0.06
+
+patterns:
+  - hotspot_id: H01
+    location: GWALIOR-01
+    service: handpump
+    start_week: 5
+    end_week: 48
+    severity: 0.9
+    volume: 29
+    profile: parts
+    intervention_applied_week: 28
+    post_profile: recovered
+    post_volume: 13
+    matched_control_location: GWALIOR-02
+  - hotspot_id: H02
+    location: BHIND-03
+    service: handpump
+    start_week: 8
+    end_week: 42
+    severity: 0.8
+    volume: 24
+    profile: vacancy
+  - hotspot_id: H03
+    location: MORENA-05
+    service: pipeline
+    start_week: 5
+    end_week: 48
+    severity: 0.89
+    volume: 28
+    profile: patch
+    intervention_applied_week: 30
+    post_profile: recovered
+    post_volume: 12
+    matched_control_location: MORENA-06
+  - hotspot_id: H04
+    location: DATIA-07
+    service: pipeline
+    start_week: 12
+    end_week: 42
+    severity: 0.77
+    volume: 23
+    profile: contractor
+  - hotspot_id: H05
+    location: SHIVPURI-09
+    service: billing_connection
+    start_week: 7
+    end_week: 45
+    severity: 0.81
+    volume: 26
+    profile: routing
+  - hotspot_id: H06
+    location: BHIND-10
+    service: water_quality
+    start_week: 5
+    end_week: 49
+    severity: 0.91
+    volume: 29
+    profile: fast_closure
+    intervention_applied_week: 30
+    post_profile: recovered
+    post_volume: 12
+    matched_control_location: BHIND-11
+  - hotspot_id: H07
+    location: SHIVPURI-11
+    service: supply_timing
+    start_week: 15
+    end_week: 27
+    severity: 0.79
+    volume: 30
+    profile: ageing
+  - hotspot_id: H08
+    location: DATIA-10
+    service: tanker
+    start_week: 50
+    end_week: 52
+    severity: 0.87
+    volume: 28
+    volume_ramp: 22
+    profile: schedule
+    kind: emerging
+  - hotspot_id: D01
+    location: GWALIOR-08
+    service: handpump
+    start_week: 21
+    end_week: 22
+    severity: 0.10
+    volume: 60
+    profile: decoy
+    kind: decoy
+  - hotspot_id: D02
+    location: MORENA-09
+    service: tanker
+    start_week: 31
+    end_week: 33
+    severity: 0.11
+    volume: 40
+    profile: decoy
+    kind: decoy
+  - hotspot_id: D03
+    location: DATIA-03
+    service: water_quality
+    start_week: 16
+    end_week: 16
+    severity: 0.08
+    volume: 72
+    profile: decoy
+    kind: decoy
+  - hotspot_id: C01
+    location: GWALIOR-02
+    service: handpump
+    start_week: 5
+    end_week: 48
+    severity: 0.0
+    volume: 29
+    profile: parts
+    kind: control
+  - hotspot_id: C03
+    location: MORENA-06
+    service: pipeline
+    start_week: 5
+    end_week: 48
+    severity: 0.0
+    volume: 28
+    profile: patch
+    kind: control
+  - hotspot_id: C06
+    location: BHIND-11
+    service: water_quality
+    start_week: 5
+    end_week: 49
+    severity: 0.0
+    volume: 29
+    profile: fast_closure
+    kind: control

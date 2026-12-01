@@ -1,0 +1,16 @@
+# Approximate district reference points. All blocks and cells below are fictional.
+Gwalior:
+  center: [78.154, 26.030]
+  blocks: [[Kesarpani, केसरपानी], [Ratanbagh, रतनबाग], [Ambar Kheda, अंबर खेड़ा]]
+Bhind:
+  center: [78.716, 26.509]
+  blocks: [[Sona Tal, सोना ताल], [Khirai, खिराई], [Dhavarpur, धावरपुर]]
+Morena:
+  center: [77.869, 26.414]
+  blocks: [[Pipalwadi, पीपलवाड़ी], [Toranpura, तोरणपुरा], [Chander Kalan, चंदर कलां]]
+Datia:
+  center: [78.512, 25.739]
+  blocks: [[Kanak Tal, कनक ताल], [Banspuri, बांसपुरी], [Nirmal Kheda, निर्मल खेड़ा]]
+Shivpuri:
+  center: [77.799, 25.380]
+  blocks: [[Kadambari, कदंबरी], [Neel Van, नील वन], [Gulabpura, गुलाबपुरा]]

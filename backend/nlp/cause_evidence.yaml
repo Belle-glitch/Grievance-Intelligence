@@ -1,0 +1,103 @@
+PARTS_MATERIAL_SHORTAGE:
+  phrases:
+    hi: [रॉड नहीं है, भंडार से निकली ही नहीं, पुर्जा नहीं मिला, स्टोर में नहीं थे, स्पेयर पार्ट नहीं, पुर्जे खत्म हैं]
+    en: [out of stock, never came from the store, no replacement part, spare parts unavailable, spare parts ran out, no spare parts]
+    hinglish: [stock khatam, godown se issue nahi hui, spare part hi nahi tha, stock mein nahin, spare part nahi mila, part khatam]
+  prototypes:
+    - "The fitter cannot finish the repair because the store has no replacement rods or seals."
+    - "The spare parts ran out and the workshop has nothing to replace the damaged component."
+    - "गोदाम में बदलने के लिए सही पुर्जा नहीं है और रॉड भी नहीं मिली।"
+    - "सील और रॉड का भंडार खाली था, इसलिए मरम्मत अधूरी रही।"
+    - "mistri spare part lene gaya par store mein rod ka stock khatam tha"
+    - "godown se seal nahi mili isliye damaged part badla nahi ja saka"
+
+STAFF_VACANCY_NO_VISIT:
+  phrases:
+    hi: [मिस्त्री नहीं आया, मिस्त्री की जगह अभी खाली, दौरा नहीं हुआ, पद खाली, मौके पर जाना बाकी, कोई कर्मचारी नहीं आया]
+    en: [without a field visit, no site visit, no field visit, mechanic post is vacant, mechanic post vacant, covering another area, technician position vacant]
+    hinglish: [visit pe nahi aayi, mechanic ki post khaali, fitter hai usko dusri side bheja, mistri ki post khali, field visit pending, mechanic nahi aaya]
+  prototypes:
+    - "Nobody inspected the site because the local mechanic job is vacant."
+    - "The crew was assigned elsewhere and a technician has yet to visit."
+    - "मिस्त्री का पद खाली होने से कोई भी कर्मचारी मौके पर नहीं आया।"
+    - "दूसरे इलाके में कर्मचारी लगा है और यहां का दौरा बाकी है।"
+    - "local mechanic ki post khaali hai isliye site par dekhne koi nahi aaya"
+    - "team dusre area mein thi aur field visit abhi bhi pending hai"
+
+TEMPORARY_FIX_NOT_PERMANENT:
+  phrases:
+    hi: [टेप लगाया था, मिट्टी भरकर चले गए, पैबंद उसी जगह उखड़ गया, फिर से क्लैंप लगाया, हिस्सा बदला नहीं गया, अस्थायी मरम्मत]
+    en: [tape put on this same joint, without replacing the damaged run, same patch put on, patch failed again, clamped the same leaking stretch again, pipe replacement still pending, temporary patch]
+    hinglish: [joint tape se band kiya, damaged piece replace nahi kiya, patch wahi se nikal gaya, phir se clamp laga diya, pipe badalna baki hai, temporary patch dobara khul gaya]
+  prototypes:
+    - "The same joint opened again because the last repair was only a temporary patch."
+    - "They put a clamp on the leak again and still have not replaced the damaged pipe."
+    - "उसी जोड़ पर लगाया हुआ अस्थायी पैबंद फिर उखड़ गया और पाइप नहीं बदला।"
+    - "पाइप के टूटे हिस्से को बदलने के बजाय उसी जगह क्लैंप लगाया गया।"
+    - "pichla patch fir khul gaya aur damaged pipe ko abhi tak badla nahi"
+    - "tape lagakar leak band kiya tha lekin wahi joint dobara khul gaya"
+
+CONTRACTOR_PAYMENT_DELAY:
+  phrases:
+    hi: [भुगतान रुकने पर, बिल निकलने के बाद, पिछला भुगतान बाकी, भुगतान रुका है, ठेकेदार का बकाया, ठेकेदार को पैसे नहीं मिले]
+    en: [contractor stopped sending the crew, payment was held, work will resume after the bill clears, previous invoice is unpaid, contractor payment pending, contractor invoice overdue, contractor has not been paid]
+    hinglish: [payment atki, bill clear hone pe aayenge, purana payment pending, thekedar ka payment pending, contractor ka invoice ruka]
+  prototypes:
+    - "The contractor stopped the work because payment for the previous invoice was withheld."
+    - "The trench is still open and the contractor will return once the outstanding bill is cleared."
+    - "ठेकेदार का पिछला भुगतान रुका है और इसलिए उसकी टीम काम पूरा करने नहीं आई।"
+    - "खुदाई के बाद ठेकेदार ने काम रोक दिया क्योंकि उसका बिल बाकी है।"
+    - "thekedar ka bill clear nahi hua isliye uski team kaam adhura chhod gayi"
+    - "contractor ka purana payment atka tha aur team ab kaam par nahi aati"
+
+ROUTING_JURISDICTION_PINGPONG:
+  phrases:
+    hi: [एक दूसरे का क्षेत्र, वार्ड कार्यालय फिर वापस, फाइल कई बार इधर से उधर, क्षेत्राधिकार तय करने, बार बार विभाग बदला, वापस दूसरे कार्यालय भेजी]
+    en: [address belongs to the other team, ward desk and back again, reassigned repeatedly, maintenance jurisdiction is unclear, transferred back and forth, both offices claim the other]
+    hinglish: [address dusre ke area mein, ward office aur fir wapas, idhar udhar transfer, file district ko wapas bheji, area kis desk ke under, complaint phir dusre office bheji]
+  prototypes:
+    - "The ticket was sent back and forth between two offices because each disputed jurisdiction."
+    - "The district returned the repeatedly reassigned complaint to the ward desk again."
+    - "दोनों दफ्तर इसे दूसरे का क्षेत्र बताते हैं और शिकायत वापस भेज देते हैं।"
+    - "क्षेत्राधिकार स्पष्ट नहीं होने से फाइल बार बार अलग कार्यालयों को भेजी गई।"
+    - "dono desk area apna nahi bolte aur ticket idhar udhar transfer karte hain"
+    - "file ward office se district aur phir district se ward wapas bhej di"
+
+INFRA_AGEING_CAPACITY:
+  phrases:
+    hi: [पुरानी लाइन गर्मियों में शाम, पुराना वाल्व पूरी तरह, छोटी पुरानी लाइन, पुरानी लाइन शाम की मांग, जर्जर पाइप की क्षमता, पुरानी लाइन दबाव नहीं]
+    en: [old main cannot hold pressure, old valve fully open, same narrow old line, old supply line cannot handle evening demand, ageing pipe lacks capacity, old main cannot meet demand]
+    hinglish: [purani line garmi ki evening, old valve full open, choti purani line, purani line evening demand, purana pipe peak demand, purani pipe pressure nahi sambhalti]
+  prototypes:
+    - "The ageing narrow water main cannot maintain pressure during the summer evening peak."
+    - "The old valve is fully open, but the undersized main cannot serve the new homes."
+    - "पुरानी छोटी लाइन गर्मियों की शाम में बढ़ी हुई मांग और दबाव नहीं संभाल पाती।"
+    - "नए घर जुड़ने के बाद जर्जर पाइप की क्षमता कम पड़ रही है।"
+    - "purani choti supply line garmi ki shaam ka pressure nahi sambhalti"
+    - "nayi colony jud gayi hai aur old pipe evening ki peak demand nahi sambhalta"
+
+CLOSURE_WITHOUT_VERIFICATION:
+  phrases:
+    hi: [किसी ने मौके पर जांच नहीं की, किसी ने पूछा तक नहीं, रिपोर्ट बंद दिख रही है वहां कोई आया ही नहीं, बिना सत्यापन बंद, जांच के बिना बंद]
+    en: [resolved message before anyone checked, marked fixed without verification, shows closed even though no one turned up, nobody called to confirm it worked, closed without checking, closed without verification, marked fixed before inspection]
+    hinglish: [resolved ka sms aaya koi site par check, fixed mark kar diya phone pe bhi confirm nahi, ticket close dikh raha but kisi ne aake test nahi, bina verify kiye close, bina check kiye band]
+  prototypes:
+    - "The report was marked resolved without visiting the site or checking if the fault was fixed."
+    - "The closure message arrived before anyone called to confirm the repair worked."
+    - "बिना मौके पर जांच या पुष्टि किए शिकायत को बंद कर दिया गया।"
+    - "निस्तारण का संदेश आया लेकिन किसी ने मरम्मत की पुष्टि नहीं की।"
+    - "ticket close kar diya lekin site par aakar kisi ne repair check nahi kiya"
+    - "fixed ka sms mil gaya par kisi ne call karke confirm nahi kiya"
+
+CITIZEN_COMMUNICATION_GAP:
+  phrases:
+    hi: [सूचना नहीं मिली, सूची अभी पुराने रास्ते, पर्ची पर अभी भी पुराना समय, नई सूचना मोहल्ले तक नहीं पहुंची, समय बदलने की खबर नहीं मिली]
+    en: [changed without notice, posted list still shows the old one, different time from the one printed, revised arrival time did not reach, schedule change was not announced, route change was never announced]
+    hinglish: [slot change hua par hume koi msg nahi mila, list par abhi bhi old route, slip par purana schedule, naya timing ka msg basti tak nahi gaya, change ki khabar nahi mili]
+  prototypes:
+    - "The tanker schedule changed, but residents were given no notice about the new time."
+    - "The driver uses the new route while the posted schedule still tells residents to wait on the old one."
+    - "टैंकर का नया समय बदल गया और इसकी सूचना मोहल्ले तक नहीं पहुंची।"
+    - "चालक ने रास्ता बदला लेकिन पर्ची पर पुराना रास्ता और समय लिखा रहा।"
+    - "tanker ka route change hua par naye time ka msg basti tak nahi pahuncha"
+    - "desk se naya slot bataya lekin purani slip badalne ki khabar nahi di"
