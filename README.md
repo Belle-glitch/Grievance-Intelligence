@@ -13,7 +13,7 @@ Root-cause analytics for public-service grievances, built around a CM Helpline 1
 ![React + Vite](https://img.shields.io/badge/frontend-React%20%2B%20Vite-646cff)
 ![Languages](https://img.shields.io/badge/languages-Hindi%20%7C%20Hinglish%20%7C%20English-c0392b)
 
-[Live demo (static)](https://belle-glitch.github.io/grievance-dashboard-demo/) ·
+[Live demo](https://grievance-intelligence-eight.vercel.app) ·
 [Demo walkthrough](docs/DEMO_SCRIPT.md) ·
 [Evaluation](docs/EVAL_REPORT.md) ·
 [Model card](docs/MODEL_CARD.md)
